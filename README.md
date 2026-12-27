@@ -13,4 +13,4 @@ Repository ini berisi hasil pengerjaan tugas **Study Jam #1** divisi Mobile Deve
 - `screenshots/profil-app.png` — Tangkapan layar aplikasi saat dijalankan.
 
 ## Preview Aplikasi
-![Tampilan Aplikasi Profil](screenshots/profil-app.png)
+![Tampilan Aplikasi Profil](screenshots/Screenshot_20261227_194059.png)
